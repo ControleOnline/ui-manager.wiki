@@ -24,27 +24,39 @@
 
 ## Objetivo
 
-Home base da wiki tecnica do submodulo `ui-manager`.
+Home base da wiki técnica do submódulo `ui-manager`.
 
-## Acesso rapido
+## Acesso rápido
 
 | Destino | Link |
 | --- | --- |
-| Repositorio | https://github.com/ControleOnline/ui-manager |
+| Repositório | https://github.com/ControleOnline/ui-manager |
 | Wiki principal | https://github.com/ControleOnline/app-community/wiki |
 | Wiki complementar | https://github.com/ControleOnline/api-community/wiki |
 | Documentação para clientes | https://ajuda.controleonline.com/ |
 | read.me | https://read.me/ |
 | Linkra | https://linkra.co/ |
 
+## Fluxos de negócio
+
+| Página | Descrição |
+| --- | --- |
+| [Onboarding da empresa](Onboarding-da-empresa) | Cockpit de implantação MANAGER: diagnóstico progressivo, jornada condicional e rascunho local (sem escrita ERP) — [ui-manager#11](https://github.com/ControleOnline/ui-manager/issues/11) |
+
+## Instalação e operação
+
+| Página | Descrição |
+| --- | --- |
+| [Instalação](Instalacao) | Referências de instalação técnica do módulo |
+
 ## Padrão
 
-1. logo institucional
-2. botao de doacao e site
-3. resumo do proposito do submodulo
-4. links para a wiki principal e para a wiki complementar
-5. contratos, integracoes e troubleshooting do proprio modulo
+1. logo institucional  
+2. botão de doação e site  
+3. resumo do propósito do submódulo  
+4. links para a wiki principal e para a wiki complementar  
+5. contratos, integrações e troubleshooting do próprio módulo  
 
 ## Contexto
 
-Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de detalhe funcional, a documentacao continua nesta wiki e nao no AGENTS.md.
+Esta página deve ser a porta de entrada do módulo. Quando o módulo precisar de detalhe funcional, a documentação continua nesta wiki e não no AGENTS.md.
